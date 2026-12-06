@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" fill="#F4EFE4" />
+  <circle cx="300" cy="210" r="120" fill="#FDFBF7" stroke="#D9E0D2" stroke-width="6" />
+  <circle cx="300" cy="210" r="90" fill="#EEF2EA" />
+  <path d="M262 248C262 204 294 170 338 170C338 214 306 248 262 248Z" fill="#3F4F35" />
+  <path d="M262 248L338 170" stroke="#FBF8F1" stroke-width="4" stroke-linecap="round" />
+  <text x="300" y="370" text-anchor="middle" fill="#565F50" font-family="Georgia, serif" font-size="22" letter-spacing="2">DINESPOT KITCHEN</text>
+</svg>
